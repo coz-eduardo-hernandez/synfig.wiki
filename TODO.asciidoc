@@ -1,0 +1,10 @@
+
+. Regarding Discourse, sometime in the near future I’ll test a few themes to propose changes
+. Before moving to work to Synfig I’m gonna have to get it to build
+. After getting it to build, the first thing is fixing the build process
+. There are a bunch of bugs in Synfig that bother me. Maybe I’ll squash a couple
+. Docs also bother me, so I’ll help with migration, but I’m not sure if I’ll do that before or after bug squashing
+. Regarding creating a path for newbies, I’ll do that after working on the docs
+. After all that, there are a couple new features that I’d like in Synfig, so I may add them
+. And then I’ll vanish into the wild unknown
+
