@@ -23,5 +23,6 @@
 * A good thing about CMake is that it supports ninja
 * CMake was built from the beginning for C++ support
 * If you use CMake, learn the newer not terrible ways to use it
+* Autotools is better for low level software; it is more compatible with other systems, has fewer requirements, and allows tweaking very fine details better
 
 
