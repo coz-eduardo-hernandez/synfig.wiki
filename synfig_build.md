@@ -5,6 +5,7 @@
 * Allow separating 'clean', 'configure', 'make' steps
 * The mode when building with debug symbols should be verbose by default? V=1 for autotools or VERBOSE=1 for CMake
 * There are scripts for building Docker files, not sure how changes would impact those
+* Allow installation of multiple versions on the same machine, but give the option to uninstall older versions. Also allow debug and 'production' builds on the same machine
 
 ## About the current autotools process
 * the autotools debug file copies the build.conf file (if the user created one) to the build dir, so far it only supports multithreads for make?
