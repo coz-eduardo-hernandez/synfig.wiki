@@ -1,5 +1,6 @@
 
 == Development
+
 2. Get the autotools to build
 3. After getting it to build, the first thing is fixing the build process
 4. There are a bunch of bugs in Synfig that bother me. Maybe I’ll squash a couple
