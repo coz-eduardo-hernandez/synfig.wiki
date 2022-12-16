@@ -19,5 +19,6 @@
 * Don't write plain Makefiles
 * Visual Studio C++ support is poor currently. Maybe it's not worth to have CMake for that reason?
 * Recursive building is bad ( https://accu.org/journals/overload/14/71/miller_2004/ ). Build at the top with 1 or more files instead.
+* If you use CMake, the newest version you should use is the one in Debian stable (3.18.3 rn)
 
 
