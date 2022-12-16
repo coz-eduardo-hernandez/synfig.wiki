@@ -6,6 +6,7 @@ Just a personal wiki for me to keep my thoughts about Synfig development
 * [[Synfig's .sif file format|sif_format]]
 * [[Synfig's documentation state|synfig_docs]]
 * [[Synfig's bugs that I have noticed|synfig_bug]]
+* [[Synfig's website|synfig_website]]
 
 
 
