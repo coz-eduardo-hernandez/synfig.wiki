@@ -1,4 +1,16 @@
-* png export on cmake breaks when target is png or magick++, not imagemagick
-* the autotools debug file does some undocumented magic of copying the build.conf file (if the user created one) to the build dir
+== Goals
+* Build all with a single command
+* Allow separating the building of the ETL, Core and Studio
+* Allow separating 'clean', 'configure', 'make' steps
+* The mode when building with debug symbols should be verbose by default? V=1 for autotools or VERBOSE=1 for CMake
+* There are scripts for building Docker files, not sure how changes would impact those
+
+== About the current autotools process
+* the autotools debug file copies the build.conf file (if the user created one) to the build dir, so far it only supports multithreads for make?
 * using namespace std is the cause of breakable when building with the autotools... therefore a coding style guide is needed
-* If there's a debug build mode it probably should have verbose... V=1 or VERBOSE=1
+
+== About the current Cmake/ninja process
+* png export on cmake breaks when target is png or magick++, not imagemagick
+* ninja -v does not write output for some reason on MSYS2
+
+
