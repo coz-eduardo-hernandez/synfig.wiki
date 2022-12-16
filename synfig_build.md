@@ -15,4 +15,8 @@
 * png export on cmake breaks when target is png or magick++, not imagemagick
 * ninja -v does not write output for some reason on MSYS2
 
+## Recommendations I've found
+* Don't write plain Makefiles
+* Visual Studio C++ support is poor currently. Maybe it's not worth to have CMake for that reason?
+
 
