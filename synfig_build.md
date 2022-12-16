@@ -7,6 +7,9 @@
 * There are scripts for building Docker files, not sure how changes would impact those
 * Allow installation of multiple versions on the same machine, but give the option to uninstall older versions. Also allow debug and 'production' builds on the same machine
 
+## Limitations
+* I can't help with the Mac builds
+
 ## About the current autotools process
 * the autotools debug file copies the build.conf file (if the user created one) to the build dir, so far it only supports multithreads for make?
 * using namespace std is the cause of breakable when building with the autotools... therefore a coding style guide is needed
