@@ -7,6 +7,7 @@ Just a personal wiki for me to keep my thoughts about Synfig development
 * [[Synfig's documentation state|synfig_docs]]
 * [[Synfig's bugs that I have noticed|synfig_bug]]
 * [[Synfig's website|synfig_website]]
+* [[Similar software|software_ref]]
 
 
 
