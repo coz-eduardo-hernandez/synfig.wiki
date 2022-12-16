@@ -12,6 +12,8 @@
 * using namespace std is the cause of breakable when building with the autotools... therefore a coding style guide is needed
 
 ## About the current Cmake/ninja process
+* There are a bunch of open issues with the build system at https://github.com/synfig/synfig/issues?page=1&q=is%3Aissue+is%3Aopen+cmake
+* There are also a bunch of pull requests at https://github.com/synfig/synfig/pulls?q=is%3Apr+is%3Aopen+cmake
 * png export on cmake breaks when target is png or magick++, not imagemagick
 * ninja -v does not write output for some reason on MSYS2
 
