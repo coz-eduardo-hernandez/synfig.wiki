@@ -5,3 +5,5 @@ Instead of Documentation maybe 'Manual' to make it clear it's for the users woul
 Better translation support; some parts are not translated.
 
 It says the software is licensed under GPL v3... wikipedia says 2 or later.
+
+Animations on an animation software website would be nice
