@@ -6,7 +6,7 @@ I'm not sure if Synfig's goals are stated anywhere, but goals and a roadmap woul
 Among the roadmap, getting financing would also be great.
 
 ## Toolset
-* Maybe it would be good for synfig core to have a verbose mode. For example, it being able to print the command run when exporting with imagemagick would help debugging rn.
+* Maybe it would be good for synfig core to have a verbose mode. For example, it being able to print the command run when exporting with imagemagick would help debugging rn.... but it seems some functions have a 'quiet' variable that is off for releases... wouldn't it be better to use #IFDEF?
 * Would be good if Synfig didn't generate images when building if the images are present? Helps with incremental builds
 
 ## Devs
