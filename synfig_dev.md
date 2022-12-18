@@ -12,10 +12,11 @@ Among the roadmap, getting financing would also be great.
 ## Devs
 Right now, I know there's one lead dev, but I think all the other devs are loosely. It would be nice to have 'leads' for subgroups, for example forum management, doc management, multi-platform support or whatever.
 
-### People who have merged in the last 90 days (17 Dec 22)
+### People who have merged or have reviewed pull requests in the last 90 days (17 Dec 22)
 * rodolforg
 * imburgher
 * ice0
 * morevnaproject
 * mohamedAdhamc
 * pgilfernandez
+* Keyikedalube
