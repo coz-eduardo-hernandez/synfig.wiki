@@ -1,3 +1,5 @@
+There is a module for svg...
+
 Plain SVG import works?
 
 It seems SVG -> SIF support is implemented as an XSLT transform?
