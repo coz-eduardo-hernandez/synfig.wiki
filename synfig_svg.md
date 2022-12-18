@@ -1,5 +1,7 @@
 Plain SVG import works?
 
+It seems SVG -> SIF support is implemented as an XSLT transform?
+
 ## Resources
 * https://wiki.synfig.org/Doc:Svg2synfig
 * https://forums.synfig.org/t/importing-svg-inkscape-images-into-synfig/670
