@@ -2,6 +2,8 @@
 == Development
 
 1. Let's try to fix https://github.com/synfig/synfig/issues/2204
+    1. Have to develop on Linux to get the Debug build
+    2. imagemagick is the one failing rn
 
 2. Get the autotools to build
 3. After getting it to build, the first thing is fixing the build process
