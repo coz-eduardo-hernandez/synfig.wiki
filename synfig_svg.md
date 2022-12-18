@@ -4,7 +4,9 @@ It seems SVG -> SIF support is implemented as an XSLT transform?
 
 The first thing is using the viewbox in svg to the canvas size? but there's image size, X and Y resolution, X and Y physical width, image area and image span in Synfig
 
+## SVG Module
 All the juicy stuff is in synfig-core/src/modules/mod_svg/svg_parser.cpp
+Point of entry is the open_svg func
 
 ## Resources
 * https://wiki.synfig.org/Sif2svg a transform to do the opposite
