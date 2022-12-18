@@ -1,3 +1,5 @@
+Since I've decided to go the other route and add SVG import support to Synfig, I may just disregard Inkscape's .sif export
+
 ## Inkscape's .sif output files
 share/extensions/synfig_fileformat.py
 share/extensions/synfig_output.inx
