@@ -2,6 +2,8 @@ Plain SVG import works?
 
 It seems SVG -> SIF support is implemented as an XSLT transform?
 
+The first thing is using the viewbox in svg to the canvas size? but there's image size, X and Y resolution, X and Y physical width, image area and image span in Synfig
+
 ## Resources
 * https://wiki.synfig.org/Doc:Svg2synfig
 * https://forums.synfig.org/t/importing-svg-inkscape-images-into-synfig/670
