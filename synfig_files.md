@@ -3,7 +3,7 @@
 
 Current files in the top level directory:
 
-* .github/
+* .github/ +
 * .tx/
 * .vscode/
 * ETL/ +
@@ -31,7 +31,7 @@ Current files in the top level directory:
 * 2-build-msys-cmake.sh
 * 2-build-production.sh
 * 3-package-osx-dmg.sh
-* CMakeLists.txt
+* CMakeLists.txt +
 * ChangeLog-development.md
 * ChangeLog-generate.sh
 * ChangeLog-split.sh
