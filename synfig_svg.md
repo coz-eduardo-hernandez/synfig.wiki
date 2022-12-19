@@ -14,6 +14,7 @@ The first thing is using the viewbox in svg to the canvas size? but there's imag
 ## Resources
 * https://www.w3.org/TR/SVG/struct.html#NewDocument
 * https://developer.mozilla.org/en-US/docs/Web/SVG
+* https://libxmlplusplus.sourceforge.net/reference/html/classxmlpp_1_1Element.html
 * https://wiki.synfig.org/Sif2svg a transform to do the opposite
 * https://wiki.synfig.org/Doc:Svg2synfig
 * https://forums.synfig.org/t/importing-svg-inkscape-images-into-synfig/670
