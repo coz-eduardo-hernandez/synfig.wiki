@@ -18,7 +18,7 @@ Current files in the top level directory:
 * synfig-osx/launcher/
 * synfig-studio/ +
 * vcpkg-ports/
-* .gitignore
+* .gitignore +
 * .travis.yml
 * .valgrind
 * 1-install-vcpkg.bat
@@ -37,9 +37,9 @@ Current files in the top level directory:
 * ChangeLog-split.sh
 * ChangeLog.last_id
 * ChangeLog.md
-* LICENSE
+* LICENSE +
 * PACKAGING.md
-* README.md
+* README.md +
 * appveyor.yml
 * build.conf.sample
 * travis.sh
