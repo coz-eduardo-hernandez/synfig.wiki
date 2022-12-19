@@ -1,19 +1,22 @@
+## Legend
++: should definitely be top level
+
 Current files in the top level directory:
 
 * .github/
 * .tx/
 * .vscode/
-* ETL/
+* ETL/ +
 * autobuild/
 * bugs/
 * cmake/
 * packaging/
 * perf/scripts/
 * snap/
-* synfig-core/
+* synfig-core/ +
 * synfig-docs/
 * synfig-osx/launcher/
-* synfig-studio/
+* synfig-studio/ +
 * vcpkg-ports/
 * .gitignore
 * .travis.yml
