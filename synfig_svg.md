@@ -8,6 +8,9 @@ The first thing is using the viewbox in svg to the canvas size? but there's imag
 1. All the juicy stuff is in synfig-core/src/modules/mod_svg/svg_parser.cpp
 2. Point of entry is the open_svg func and keep calling funcs until parser_node is called
 
+## SVG format
+The outermost tag is svg, but it can also house 'svg fragments' inside an outer svg tag
+
 ## Resources
 * https://wiki.synfig.org/Sif2svg a transform to do the opposite
 * https://wiki.synfig.org/Doc:Svg2synfig
