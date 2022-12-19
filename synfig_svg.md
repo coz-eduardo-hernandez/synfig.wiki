@@ -9,10 +9,11 @@ The first thing is using the viewbox in svg to the canvas size? but there's imag
 2. Point of entry is the open_svg func and keep calling funcs until parser_node is called
 
 ## SVG format
-* Defined at https://www.w3.org/TR/SVG/struct.html#NewDocument
 * The outermost tag is svg, but it can also house 'svg fragments' inside an outer svg tag
 
 ## Resources
+* https://www.w3.org/TR/SVG/struct.html#NewDocument
+* https://developer.mozilla.org/en-US/docs/Web/SVG
 * https://wiki.synfig.org/Sif2svg a transform to do the opposite
 * https://wiki.synfig.org/Doc:Svg2synfig
 * https://forums.synfig.org/t/importing-svg-inkscape-images-into-synfig/670
