@@ -1,9 +1,10 @@
 
 == Development
-
-1. Let's try to fix https://github.com/synfig/synfig/issues/2204
-    1. Have to develop on Linux to get the Debug build
-    2. imagemagick is the one failing rn
+1. See how far I can get with a SVG importer
+    1. Add trailing underscores to private members in the svg module. It is supposed to be all class variables, but it's a start. Commit
+    2. Implement viewport -> canvas size
+    3. ???
+    4. Profit
 
 2. Get the autotools to build
 3. After getting it to build, the first thing is fixing the build process
