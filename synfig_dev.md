@@ -1,4 +1,5 @@
 ## Guidelines
+* The commit style is enforced by CI. They are supposed to follow https://www.conventionalcommits.org/en/v1.0.0/ as per GitHub's commitlint
 A simple coding style would be nice. For example, using namespace std; was causing a conflict in the definition of byte which was preventing the build with autotools.
 
 I'm not sure if Synfig's goals are stated anywhere, but goals and a roadmap would be nice. A goal could also be to NOT do raster manipulations.
