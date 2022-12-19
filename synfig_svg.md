@@ -15,7 +15,7 @@ The first thing is using the viewbox in svg to the canvas size? but there's imag
 * I downloaded malaysia_sodipodi.svg from FreeCiv, GPLv2
 
 ## Resources
-* https://www.w3.org/TR/SVG/struct.html#NewDocument
+* https://www.w3.org/TR/SVG/struct.html#NewDocument or https://svgwg.org/svg2-draft/single-page.html
 * https://developer.mozilla.org/en-US/docs/Web/SVG
 * https://libxmlplusplus.sourceforge.net/reference/html/annotated.html
 * https://wiki.synfig.org/Sif2svg a transform to do the opposite
