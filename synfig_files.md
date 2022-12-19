@@ -4,7 +4,7 @@
 Current files in the top level directory:
 
 * .github/ +
-* .tx/
+* .tx/ + Transifex project https://developers.transifex.com/docs/using-the-client 
 * .vscode/
 * ETL/ +
 * autobuild/
