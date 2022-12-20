@@ -23,7 +23,7 @@ Okay, Synfig uses Discourse probably because they got it for free or got caught 
     * Edit format is MarkDown, there's even HTML -> MarkDown conversion on paste
 * Unnecessary behavior
     * New user badges are baggage. They polute notifications.
-    * I love tags, but I don't think they are useful for this forum. Admin -> Settings -> Tags -> 'tagging enabled' to false
+    * I love tags, but I don't think they are useful for this forum, there are quite a few tags set, but I don't think anyone is actually using them to browse posts. Admin -> Settings -> Tags -> 'tagging enabled' to false
 * Unexpected automatic behavior
     * It seems topics are automatically tracked after 5 minutes by default
     * Edits has a time limit, and this is not documented. The only reason for us to set this, is to prevent SPAM by account hijacking since edits have a publicly-viewable history. Therefore Sidebar -> Community -> Admin -> Settings -> Posting -> 'post edit time limit' should be 43200 and this should be documented. Likewise Sidebar -> Community -> Admin -> Settings -> Posting -> 'post undo action window mins' should also be 43200 .
