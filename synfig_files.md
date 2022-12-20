@@ -14,7 +14,7 @@ Current files in the top level directory:
 * ETL/ +
 * autobuild/ = If I plan to use only CMake, this folder is useless
 * bugs/ -
-* cmake/
+* cmake/ +
 * packaging/
 * perf/scripts/
 * snap/
