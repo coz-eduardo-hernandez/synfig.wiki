@@ -19,6 +19,7 @@ The Synfig Project doesn't seem to have a formal executive structure.
 * https://opencollective.com/synfig
 * https://www.patreon.com/synfig
 * https://twitter.com/Synfig
+* https://www.youtube.com/@YOWKhemardi
 
 ### Priviledge holders
 
