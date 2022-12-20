@@ -10,6 +10,7 @@ Just a personal wiki for me to keep my thoughts about Synfig development
 ## Components
 * [[Synfig's documentation state|synfig_docs]]
 * [[Synfig's website|synfig_website]]
+    * [[Synfig's forum|synfig_forum]]
 * [[Synfig's Github repos|synfig_github]]
 
 ## Software
