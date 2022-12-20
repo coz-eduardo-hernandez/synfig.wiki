@@ -8,7 +8,7 @@
 ### Maintain flexibility
 * Allow separating the building of the ETL, Core and Studio
 * Allow separating 'clean', 'configure', 'make' steps
-* Clear separation between required and optional dependencies
+* Clear separation between required vs optional and library vs program dependencies
 ### Facilitate development
 * The mode when building with debug symbols should be verbose by default? V=1 for autotools or VERBOSE=1 for CMake
 * Allow installation of multiple versions on the same machine, but give the option to uninstall older versions. Also allow debug and 'production' builds on the same machine
