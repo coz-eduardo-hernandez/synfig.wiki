@@ -1,11 +1,14 @@
 ## Goals
 * Build all with a single command
-* Easy to maintain!
+* Single process
+* Non-recursive
 * Allow separating the building of the ETL, Core and Studio
 * Allow separating 'clean', 'configure', 'make' steps
+* Clear separation between required and optional dependencies
 * The mode when building with debug symbols should be verbose by default? V=1 for autotools or VERBOSE=1 for CMake
 * There are scripts for building Docker files, not sure how changes would impact those
 * Allow installation of multiple versions on the same machine, but give the option to uninstall older versions. Also allow debug and 'production' builds on the same machine
+* Well documented
 
 ## Limitations
 * I can't help with the Mac builds
