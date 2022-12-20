@@ -11,6 +11,9 @@ The first thing is using the viewbox in svg to the canvas size? but there's imag
 ## SVG format
 * The outermost tag is svg, but it can also house 'svg fragments' inside an outer svg tag
 
+### Non-standard variations
+* Inkscape svg nodes have Inkscape:label attribute. There should be an import option to use these instead of ID's for Synfig's layer names
+
 ## Testing
 * I downloaded malaysia_sodipodi.svg from FreeCiv, GPLv2
 
