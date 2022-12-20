@@ -24,7 +24,7 @@ Okay, Synfig uses Discourse probably because they got it for free or got caught 
 * Unexpected automatic behavior
     * It seems topics are automatically tracked after 5 minutes by default
 * It's inconsistent
-    * 
+    * New and Unread top menus only appear if there's something new or unread 
 
 ## Suggestions
 This is stuff that I like, but others may not
