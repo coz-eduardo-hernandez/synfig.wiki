@@ -1,6 +1,6 @@
 ## Goals
 * Build all with a single command
-* Single process
+* Single pipeline
 * Non-recursive
 * Allow separating the building of the ETL, Core and Studio
 * Allow separating 'clean', 'configure', 'make' steps
