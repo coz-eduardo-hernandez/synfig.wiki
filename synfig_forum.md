@@ -25,6 +25,7 @@ Okay, Synfig uses Discourse probably because they got it for free or got caught 
 * Unnecessary behavior
     * New user badges are baggage. They polute notifications.
     * I love tags, but I don't think they are useful for this forum, there are quite a few tags set, but I don't think anyone is actually using them to browse posts. Admin -> Settings -> Tags -> 'tagging enabled' to false
+    * Admin -> Settings -> Posting -> 'min topic title length' set to 8 instead of 15
 * Unexpected automatic behavior
     * It seems topics are automatically tracked after 5 minutes by default
     * Edits has a time limit, and this is not documented. The only reason for us to set this, is to prevent SPAM by account hijacking since edits have a publicly-viewable history. Therefore Sidebar -> Community -> Admin -> Settings -> Posting -> 'post edit time limit' should be 43200 and this should be documented. Likewise Sidebar -> Community -> Admin -> Settings -> Posting -> 'post undo action window mins' should also be 43200 .
@@ -39,6 +40,7 @@ This is stuff that I like, but others may not
     * Sidebar -> Community -> Admin -> Settings -> Basic Setup -> categories topics per period in top summary 10 instead of 20
     * Sidebar -> Community -> Admin -> Settings -> Basic Setup -> categories topics per period in top page 15 instead of 20
 * Suggested topics are not useful most of the time, or for most users. What are our use cases? this may be helpful for a support forum *only* if they are to be used, and limited to 3, but my preference is to set Sidebar -> Community -> Admin -> Settings -> Basic Setup -> suggested topics to 0
+* I noticed Konstantin posts repeatedly in the weekly report, if he posts 3 times then he'll get an error, so maybe Admin -> Settings -> Posting -> 'max consecutive replies' should be more than the default of 3
 
 ## Notes about the Synfig forum
 * In sidebar -> Community ... More -> About: shows the admins and mods
