@@ -11,12 +11,16 @@ Okay, Synfig uses Discourse probably because they got it for free or got caught 
 * https://edgeryders.eu/t/discourse-admin-manual/6647 third party
 
 ## Problems
-* The current theme is hard to navigate
-* Most badges are baggage. They polute notifications.
-* A lot of information without context, both icons and text!
-* There is not enough information in the sidebar to warrant a 'more' button
+* Poor presentation
+    * The current theme is hard to navigate
+    * A lot of information without context, both icons and text!
+    * There is not enough information in the sidebar to warrant a 'more' button
+    * Instead of 'suggested topics' a better word would be 'similar topics' because it doesn't tells based on what the suggestion is done
 * Poor documentation
     * Notifications: 'normal' means notif if replies or mention; 'tracking' normal + reply count; 'watching' all replies (why even separate normal and tracking?) 
+* Unnecessary behavior
+    * Most badges are baggage. They polute notifications.
+    * 
 * Unexpected automatic behavior
     * It seems topics are automatically tracked after 5 minutes by default
 * It's inconsistent
@@ -25,6 +29,8 @@ Okay, Synfig uses Discourse probably because they got it for free or got caught 
 ## Suggestions
 This is stuff that I like, but others may not
 * Dark theme by default. Colors on dark look better, and Synfig is a visual app. The title 'Synfig Forums' remains in black currently tho.
+* Sidebar -> Community -> Admin -> Settings -> Basic Setup -> categories topics 10 instead of 20 . Is more even this way
+* Suggested topics are not useful most of the time, or for most users. What are our use cases? this may be helpful for a support forum *only* if they are to be used, and limited to 3, but my preference is to set Sidebar -> Community -> Admin -> Settings -> Basic Setup -> suggested topics to 0
 
 ## Notes about the Synfig forum
 * In sidebar -> Community ... More -> About: shows the admins and mods
