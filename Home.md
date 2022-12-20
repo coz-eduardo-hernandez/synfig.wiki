@@ -7,9 +7,10 @@ Just a personal wiki for me to keep my thoughts about Synfig development
 * [[Synfig's dev process|synfig_dev]]
 * [[Similar software|software_ref]]
 
-## Project components
+## Components
 * [[Synfig's documentation state|synfig_docs]]
 * [[Synfig's website|synfig_website]]
+* [[Synfig's Github repos|synfig_github]]
 
 ## Software
 ### About
