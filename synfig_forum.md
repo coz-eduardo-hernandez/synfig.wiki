@@ -16,6 +16,7 @@ Okay, Synfig uses Discourse probably because they got it for free or got caught 
     * A lot of information without context, both icons and text!
     * There is not enough information in the sidebar to warrant a 'more' button
     * Instead of 'suggested topics' a better word would be 'similar topics' because it doesn't tells based on what the suggestion is done
+    * Depending on the plan, the forum may not have access to themes, but if you do, I would bump the font size up just a notch
 * Poor documentation
     * Discourse doesn't have centralized comprehensive user or admin documentation, just first steps, leaving to communities the search and creation of docs
     * There should be a readme first topic, which explains that the forum has a custom configuration and to set expectations and community guidelines and whatnot
@@ -26,6 +27,12 @@ Okay, Synfig uses Discourse probably because they got it for free or got caught 
     * New user badges are baggage. They polute notifications.
     * I love tags, but I don't think they are useful for this forum, there are quite a few tags set, but I don't think anyone is actually using them to browse posts. Admin -> Settings -> Tags -> 'tagging enabled' to false
     * Admin -> Settings -> Posting -> 'min topic title length' set to 8 instead of 15
+    * It would fit best to limit posts to subcategories only
+        * Set the category configuration 'Security -> create' to false
+        * Set the category config 'Settings -> Show subcategory list above topics in this category' to true
+        * This behavior should be documented, and included in Admin -> Customize -> Text -> education.new-topic
+        * Together with that, the Tutorials, Assets & Templates, and Plugins should be grouped inside a category titled 'Resources'
+        * Show subcategory list above topics in this category.
 * Unexpected automatic behavior
     * It seems topics are automatically tracked after 5 minutes by default
     * Edits has a time limit, and this is not documented. The only reason for us to set this, is to prevent SPAM by account hijacking since edits have a publicly-viewable history. Therefore Sidebar -> Community -> Admin -> Settings -> Posting -> 'post edit time limit' should be 43200 and this should be documented. Likewise Sidebar -> Community -> Admin -> Settings -> Posting -> 'post undo action window mins' should also be 43200 .
