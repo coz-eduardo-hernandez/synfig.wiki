@@ -18,7 +18,8 @@ The first thing is using the viewbox in svg to the canvas size? but there's imag
 * The HTML namespaces allows embedding some HTML elements https://www.w3.org/TR/SVG/embedded.html#HTMLElements I don't plan to support these
 
 ## GUI
-* There should be an import option to use Inkscape's labels instead of ID's for Synfig's layer names
+* Optionn: viewbox to canvas size (yes/no)
+* Option: inkscape:label instead of ID's for Synfig's layer names (yes/no)
 * If there are any unsupported attributes inside a supported namespace, it should be told that they are not supported
 * If there are any unsupported namespaces found, this should be given as feedback and told that they are not supported
 
