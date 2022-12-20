@@ -1,7 +1,28 @@
-Who has the credentials of synfig on github? how do github groups work?
 
-who has the credentials to the website?
+## Goals
+* Transparent executive structure
+* Minimum of 2 executives
 
-Who has the top level credentials to the repo?
+## Current state
+
+The Synfig Project doesn't seem to have a formal executive structure.
+
+### Components
+
+* synfig.org website include the forum
+* https://github.com/synfig github organization
+* https://morevnaproject.org/
+* https://github.com/morevnaproject/ github organization
+* Various other scattered repos
+* Developer team
+* Users
+* https://opencollective.com/synfig
+* https://www.patreon.com/synfig
+* https://twitter.com/Synfig
+
+### Priviledge holders
+
+* Unknown for synfig.org, for github's synfig organization, open collective, patreon and twitter
+* morevnaproject Konstantin Dimitriev
 
 who manages the little funds synfig gets?
