@@ -4,6 +4,7 @@
 * Single pipeline
 * Non-recursive
 * Automated full packaging
+* Minimal symbol export
 ### Maintain flexibility
 * Allow separating the building of the ETL, Core and Studio
 * Allow separating 'clean', 'configure', 'make' steps
