@@ -38,6 +38,8 @@ Okay, Synfig uses Discourse probably because they got it for free or got caught 
     * Edits has a time limit, and this is not documented. The only reason for us to set this, is to prevent SPAM by account hijacking since edits have a publicly-viewable history. Therefore Sidebar -> Community -> Admin -> Settings -> Posting -> 'post edit time limit' should be 43200 and this should be documented. Likewise Sidebar -> Community -> Admin -> Settings -> Posting -> 'post undo action window mins' should also be 43200 .
 * It's inconsistent
     * New and Unread top menus only appear if there's something new or unread 
+* Lack of behavior
+    * For all the categories, subcategories and tags, there's not one for the forums or the website themselves :)
 
 ## Suggestions
 This is stuff that I like, but others may not
