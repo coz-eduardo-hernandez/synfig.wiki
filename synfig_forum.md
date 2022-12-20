@@ -17,12 +17,15 @@ Okay, Synfig uses Discourse probably because they got it for free or got caught 
     * There is not enough information in the sidebar to warrant a 'more' button
     * Instead of 'suggested topics' a better word would be 'similar topics' because it doesn't tells based on what the suggestion is done
 * Poor documentation
-    * Notifications: 'normal' means notif if replies or mention; 'tracking' normal + reply count; 'watching' all replies (why even separate normal and tracking?) 
+    * There should be a readme first topic, which explains that the forum has a custom configuration and to set expectations and community guidelines and whatnot
+    * Notifications: 'normal' means notif if replies or mention; 'tracking' normal + reply count; 'watching' all replies (why even separate normal and tracking?)
+    * Edit time limit is 1 month (43200 minutes). Past versions are publicly viewable.
 * Unnecessary behavior
-    * Most badges are baggage. They polute notifications.
+    * New user badges are baggage. They polute notifications.
     * 
 * Unexpected automatic behavior
     * It seems topics are automatically tracked after 5 minutes by default
+    * Edits has a time limit, and this is not documented. The only reason for us to set this, is to prevent SPAM by account hijacking since edits have a publicly-viewable history. Therefore Sidebar -> Community -> Admin -> Settings -> Posting -> 'post edit time limit' should be 43200 and this should be documented
 * It's inconsistent
     * New and Unread top menus only appear if there's something new or unread 
 
