@@ -29,5 +29,3 @@ The Synfig Project doesn't seem to have a formal executive structure.
 
 * Unknown for synfig.org, for github's synfig organization, open collective, patreon and twitter
 * morevnaproject Konstantin Dimitriev
-
-who manages the little funds synfig gets?
