@@ -17,6 +17,7 @@ Okay, Synfig uses Discourse probably because they got it for free or got caught 
     * There is not enough information in the sidebar to warrant a 'more' button
     * Instead of 'suggested topics' a better word would be 'similar topics' because it doesn't tells based on what the suggestion is done
 * Poor documentation
+    * Discourse doesn't have centralized comprehensive user or admin documentation, just first steps, leaving to communities the search and creation of docs
     * There should be a readme first topic, which explains that the forum has a custom configuration and to set expectations and community guidelines and whatnot
     * Notifications: 'normal' means notif if replies or mention; 'tracking' normal + reply count; 'watching' all replies (why even separate normal and tracking?)
     * Edit have a time limit. Past versions are publicly viewable.
