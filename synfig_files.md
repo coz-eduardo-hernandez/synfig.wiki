@@ -1,11 +1,12 @@
 ## Legend
 +: should definitely be top level
+?: needs deeper checking to know if it should be
 
 Current files in the top level directory:
 
 * .github/ +
 * .tx/ + Transifex project https://developers.transifex.com/docs/using-the-client 
-* .vscode/
+* .vscode/ ? usually shouldn't be top-level, but there may be configurations that should be shared
 * ETL/ +
 * autobuild/
 * bugs/
