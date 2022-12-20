@@ -1,11 +1,11 @@
 
 ## Goals
-* Transparent executive structure
-* Transparent governance
+* Transparent executive structure and governance
 * Minimum of 2 executives
 * User community management
-* New user path
-* New developer path
+* New user and new developer paths
+* Website, forum, and wiki
+* Financial sustainability
 
 ## Current state
 
