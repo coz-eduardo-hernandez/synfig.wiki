@@ -29,7 +29,10 @@ Okay, Synfig uses Discourse probably because they got it for free or got caught 
 ## Suggestions
 This is stuff that I like, but others may not
 * Dark theme by default. Colors on dark look better, and Synfig is a visual app. The title 'Synfig Forums' remains in black currently tho.
-* Sidebar -> Community -> Admin -> Settings -> Basic Setup -> categories topics 10 instead of 20 . Is more even this way
+* Clutter
+    * Sidebar -> Community -> Admin -> Settings -> Basic Setup -> categories topics 10 instead of 20 . Is more even this way
+    * Sidebar -> Community -> Admin -> Settings -> Basic Setup -> categories topics per period in top summary 10 instead of 20
+    * Sidebar -> Community -> Admin -> Settings -> Basic Setup -> categories topics per period in top page 15 instead of 20
 * Suggested topics are not useful most of the time, or for most users. What are our use cases? this may be helpful for a support forum *only* if they are to be used, and limited to 3, but my preference is to set Sidebar -> Community -> Admin -> Settings -> Basic Setup -> suggested topics to 0
 
 ## Notes about the Synfig forum
