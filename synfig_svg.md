@@ -10,10 +10,17 @@ The first thing is using the viewbox in svg to the canvas size? but there's imag
 
 ## SVG format
 * The outermost tag is svg, but it can also house 'svg fragments' inside an outer svg tag
-* svg allows embedding some HTML elements https://www.w3.org/TR/SVG/embedded.html#HTMLElements I don't plan to support these
 
-### Non-standard variations
-* Inkscape svg nodes have Inkscape:label attribute. There should be an import option to use these instead of ID's for Synfig's layer names
+### Supported non-standard namespaces
+* Inkscape svg nodes have Inkscape:label attribute, which should optionally be available as the layer name
+
+### Unsupported standard namespaces
+* The HTML namespaces allows embedding some HTML elements https://www.w3.org/TR/SVG/embedded.html#HTMLElements I don't plan to support these
+
+## GUI
+* There should be an import option to use Inkscape's labels instead of ID's for Synfig's layer names
+* If there are any unsupported attributes inside a supported namespace, it should be told that they are not supported
+* If there are any unsupported namespaces found, this should be given as feedback and told that they are not supported
 
 ## Testing
 * I downloaded malaysia_sodipodi.svg from FreeCiv, GPLv2
