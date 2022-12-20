@@ -1,7 +1,11 @@
 
 ## Goals
 * Transparent executive structure
+* Transparent governance
 * Minimum of 2 executives
+* User community management
+* New user path
+* New developer path
 
 ## Current state
 
