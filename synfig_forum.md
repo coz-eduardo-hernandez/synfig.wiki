@@ -25,7 +25,11 @@ Okay, Synfig uses Discourse probably because they got it for free or got caught 
     * Edit format is MarkDown, there's even HTML -> MarkDown conversion on paste
 * Unnecessary behavior
 ***
-    * New user badges are baggage. They polute notifications.
+    * New user badges are baggage. They polute notifications
+        * First *
+        * Editor
+        * Reader (totally not true)
+        * Wiki editor
 ***
     * I love tags, but I don't think they are useful for this forum, there are quite a few tags set, but I don't think anyone is actually using them to browse posts. Admin -> Settings -> Tags -> 'tagging enabled' to false
 ***
