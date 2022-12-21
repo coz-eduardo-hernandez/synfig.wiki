@@ -6,6 +6,19 @@ The first thing is using the viewbox in svg to the canvas size? but there's imag
 
 ## SVG format
 * The outermost tag is svg, but it can also house 'svg fragments' inside an outer svg tag
+### Initially supported elements
+* svg
+
+* rect
+* circle
+* ellipse
+* line
+* polyline
+* polygon
+
+* path
+* text
+
 
 ### Supported standard elements
 * svg
