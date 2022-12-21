@@ -16,7 +16,9 @@ Okay, Synfig uses Discourse probably because they got it for free or got caught 
     * A lot of information without context, both icons and text!
     * There is not enough information in the sidebar to warrant a 'more' button
     * Instead of 'suggested topics' a better word would be 'similar topics' because it doesn't tells based on what the suggestion is done
-    * Depending on the plan, the forum may not have access to themes, but if you do, I would bump the font size up just a notch
+***
+    * The categories page layout is confusing by mixing categories with general lastest posts, and poorly suited for all the current subcategories. Switch to Admin -> Settings -> Basic Setup -> 'desktop category page style': Subcategories with Featured Topics
+***
 * Poor documentation
     * Discourse doesn't have centralized comprehensive user or admin documentation, just first steps, leaving to communities the search and creation of docs
     * There should be a readme first topic, which explains that the forum has a custom configuration and to set expectations and community guidelines and whatnot
