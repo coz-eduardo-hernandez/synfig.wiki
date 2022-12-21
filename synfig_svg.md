@@ -10,7 +10,8 @@ The first thing is using the viewbox in svg to the canvas size? but there's imag
 * Compatibility options for ambiguous processing
 
 ## SVG format
-* The outermost tag is svg, but it can also house 'svg fragments' inside an outer svg tag
+* XML documents always have a single root element
+* The root element is an svg element, though there can be further svg elements inside
 
 ### Initially supported elements
 * svg
@@ -34,7 +35,7 @@ The first thing is using the viewbox in svg to the canvas size? but there's imag
 * Inkscape svg nodes have Inkscape:label attribute, which should optionally be available as the layer name
 
 ### Explicitly unsupported standards
-* XML XInclude and Entity Reference tag/nodes
+* XML XInclude
 * The HTML namespaces allows embedding some HTML elements https://www.w3.org/TR/SVG/embedded.html#HTMLElements
     * video
     * audio
@@ -48,6 +49,7 @@ Check https://www.w3.org/TR/SVG/struct.html#SVGElement
 ## GUI
 * Option: viewbox to canvas size (yes/no)
 * Option: inkscape:label instead of ID's for Synfig's layer names (yes/no)
+* Option: resolve external entities (yes/no/ask)
 * If there are any unsupported attributes inside a supported namespace, it should be told that they are not supported
 * If there are any unsupported namespaces found, this should be given as feedback and told that they are not supported
 
