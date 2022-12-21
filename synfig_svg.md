@@ -9,8 +9,8 @@ The first thing is using the viewbox in svg to the canvas size? but there's imag
 * Notification of both explicitly unsupported and unknown nodes
 * Compatibility options for ambiguous processing
 
-## SVG format
-* XML documents always have a single root element
+## SVG 2 format
+* XML 1.0 documents always have a single root element. There can be other outside elements, such as 
 * The root element is an svg element, though there can be further svg elements inside
 
 ### Initially supported elements
@@ -57,6 +57,7 @@ Check https://www.w3.org/TR/SVG/struct.html#SVGElement
 * I downloaded malaysia_sodipodi.svg from FreeCiv, GPLv2
 
 ## Resources
+* https://www.w3.org/TR/xml/
 * https://developer.mozilla.org/en-US/docs/Web/SVG/Element and https://www.w3.org/TR/SVG2/eltindex.html
 * https://www.w3.org/Graphics/SVG/IG/resources/svgprimer.html
 * https://www.w3.org/TR/SVG/struct.html#NewDocument or https://svgwg.org/svg2-draft/single-page.html
