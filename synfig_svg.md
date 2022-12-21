@@ -7,6 +7,10 @@ The first thing is using the viewbox in svg to the canvas size? but there's imag
 ## SVG format
 * The outermost tag is svg, but it can also house 'svg fragments' inside an outer svg tag
 
+### Supported standard elements
+* svg
+* 
+
 ### Supported non-standard namespaces
 * Inkscape svg nodes have Inkscape:label attribute, which should optionally be available as the layer name
 
@@ -31,6 +35,7 @@ Check https://www.w3.org/TR/SVG/struct.html#SVGElement
 * I downloaded malaysia_sodipodi.svg from FreeCiv, GPLv2
 
 ## Resources
+* https://developer.mozilla.org/en-US/docs/Web/SVG/Element and https://www.w3.org/TR/SVG2/eltindex.html
 * https://www.w3.org/Graphics/SVG/IG/resources/svgprimer.html
 * https://www.w3.org/TR/SVG/struct.html#NewDocument or https://svgwg.org/svg2-draft/single-page.html
 * https://developer.mozilla.org/en-US/docs/Web/SVG
