@@ -18,6 +18,7 @@ The Synfig Project doesn't seem to have a formal executive structure.
 * https://morevnaproject.org/
 * https://github.com/morevnaproject/ github organization
 * Various other scattered repos
+* https://sourceforge.net/projects/synfig/ including the mailing list
 * Developer team
 * Users
 * https://opencollective.com/synfig
