@@ -75,7 +75,6 @@ This is stuff that I like, but others may not
 ## Notes about the Synfig forum
 * In sidebar -> Community ... More -> About: shows the admins and mods
 * In sidebar -> Community ... More -> Users / Groups: shows the devs
-* Default Homepage -> Category is what sucks the most, in the preferences -> Interface. Change to Lastest.
 
 ## Notes about the test forum
 * There is a 'skip new user onboarding tips and badges' in preferences
