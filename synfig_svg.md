@@ -1,7 +1,3 @@
-Plain SVG import works?
-
-It seems SVG -> SIF support is implemented as an XSLT transform?
-
 The first thing is using the viewbox in svg to the canvas size? but there's image size, X and Y resolution, X and Y physical width, image area and image span in Synfig
 
 ## SVG Module
@@ -15,7 +11,13 @@ The first thing is using the viewbox in svg to the canvas size? but there's imag
 * Inkscape svg nodes have Inkscape:label attribute, which should optionally be available as the layer name
 
 ### Unsupported standard namespaces
-* The HTML namespaces allows embedding some HTML elements https://www.w3.org/TR/SVG/embedded.html#HTMLElements I don't plan to support these
+* The HTML namespaces allows embedding some HTML elements https://www.w3.org/TR/SVG/embedded.html#HTMLElements
+    * video
+    * audio
+    * iframe
+    * canvas
+* Javascript
+* SMIL (Synchronized Multimedia Integration Language)
 
 ## GUI
 * Optionn: viewbox to canvas size (yes/no)
@@ -27,6 +29,7 @@ The first thing is using the viewbox in svg to the canvas size? but there's imag
 * I downloaded malaysia_sodipodi.svg from FreeCiv, GPLv2
 
 ## Resources
+* https://www.w3.org/Graphics/SVG/IG/resources/svgprimer.html
 * https://www.w3.org/TR/SVG/struct.html#NewDocument or https://svgwg.org/svg2-draft/single-page.html
 * https://developer.mozilla.org/en-US/docs/Web/SVG
 * https://libxmlplusplus.sourceforge.net/reference/html/annotated.html and https://fossies.org/dox/libxml++-5.0.1/index.html
