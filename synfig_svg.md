@@ -1,11 +1,17 @@
 The first thing is using the viewbox in svg to the canvas size? but there's image size, X and Y resolution, X and Y physical width, image area and image span in Synfig
 
-## SVG Module
+## Current SVG Module
 1. All the juicy stuff is in synfig-core/src/modules/mod_svg/svg_parser.cpp
 2. Point of entry is the open_svg func and keep calling funcs until parser_node is called
 
+## SVG Module goals
+* Full Inkscape support for recent versions
+* Notification of both explicitly unsupported and unknown nodes
+* Compatibility options for ambiguous processing
+
 ## SVG format
 * The outermost tag is svg, but it can also house 'svg fragments' inside an outer svg tag
+
 ### Initially supported elements
 * svg
 
@@ -27,7 +33,8 @@ The first thing is using the viewbox in svg to the canvas size? but there's imag
 ### Supported non-standard namespaces
 * Inkscape svg nodes have Inkscape:label attribute, which should optionally be available as the layer name
 
-### Unsupported standard namespaces
+### Explicitly unsupported standards
+* XML XInclude and Entity Reference tag/nodes
 * The HTML namespaces allows embedding some HTML elements https://www.w3.org/TR/SVG/embedded.html#HTMLElements
     * video
     * audio
@@ -39,7 +46,7 @@ The first thing is using the viewbox in svg to the canvas size? but there's imag
 Check https://www.w3.org/TR/SVG/struct.html#SVGElement
 
 ## GUI
-* Optionn: viewbox to canvas size (yes/no)
+* Option: viewbox to canvas size (yes/no)
 * Option: inkscape:label instead of ID's for Synfig's layer names (yes/no)
 * If there are any unsupported attributes inside a supported namespace, it should be told that they are not supported
 * If there are any unsupported namespaces found, this should be given as feedback and told that they are not supported
