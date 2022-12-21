@@ -1,4 +1,4 @@
-Since I've decided to go the other route and add SVG import support to Synfig, I may just disregard Inkscape's .sif export
+Since I've decided to go the other route and add SVG import support to Synfig, I may just disregard Inkscape's .sif export... but this may still be useful, since standarizing the .sif format will have benefits
 
 ## Inkscape's .sif output files
 * share/extensions/synfig_fileformat.py
