@@ -19,6 +19,8 @@ The first thing is using the viewbox in svg to the canvas size? but there's imag
 * Javascript
 * SMIL (Synchronized Multimedia Integration Language)
 
+Check https://www.w3.org/TR/SVG/struct.html#SVGElement
+
 ## GUI
 * Optionn: viewbox to canvas size (yes/no)
 * Option: inkscape:label instead of ID's for Synfig's layer names (yes/no)
