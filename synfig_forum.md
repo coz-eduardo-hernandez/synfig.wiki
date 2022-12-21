@@ -44,8 +44,10 @@ Okay, Synfig uses Discourse probably because they got it for free or got caught 
         * Together with that, the Tutorials, Assets & Templates, and Plugins should be grouped inside a category titled 'Resources'
         * Show subcategory list above topics in this category
         * This has the issue with blocking the New Topic button if you click on a category, and displaying 'all' subcategory messages does not work anymore
+***
 * Unexpected automatic behavior
-    * It seems topics are automatically tracked after 5 minutes by default?
+***
+    * Disable automatic notifications of posts you've read for 5 minutes. Set Admin -> Settings -> User Preferences -> 'default other auto track topics after msecs': never. Document this at first so users know they can enable it if desired.
 ***
     * New and Unread top menu items only appear if there's something new or unread, and by default are sandwiched between other items. This changes the layout unexpectedly. Since the functionality may be useful at times, instead of disabling it just move the items to the be the last 2 items.
 ***
