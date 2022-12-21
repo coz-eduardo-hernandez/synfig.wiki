@@ -25,6 +25,7 @@ The Synfig Project doesn't seem to have a formal executive structure.
 * https://www.patreon.com/synfig
 * https://twitter.com/Synfig
 * https://www.youtube.com/@YOWKhemardi
+* https://web.archive.org/web/20091028095434/http://synfig.org the old old wiki which has information that was not migrated
 
 ### Priviledge holders
 
