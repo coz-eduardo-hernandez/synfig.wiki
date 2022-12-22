@@ -1,10 +1,10 @@
 ## Legend
-+: should definitely be top level
-?: needs deeper checking to know if it should be
-=: should be removed later
--: should be removed now
-A: create
-<: move to dir
+* +: should definitely be top level
+* ?: needs deeper checking to know if it should be
+* =: should be removed later
+* -: should be removed now
+* A: create
+* <: move to dir
 
 Current files in the top level directory:
 
