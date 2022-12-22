@@ -13,8 +13,36 @@ Among the roadmap, getting financing would also be great.
 ## Devs
 Right now, I know there's one lead dev, but I think all the other devs are loosely. It would be nice to have 'leads' for subgroups, for example forum management, doc management, multi-platform support or whatever
 
-## New dev path
-* https://wiki.synfig.org/Dev:Contribute_to_Code
+### New dev path
+* ReadME.md
+    * Clean up the top level of the repo
+    * Remove links to installing the binaries
+    * Remove link to building/installing from source
+    * Link to the main dev manual
+    * The [Contribute] link should read [How to contribute code] instead
+    * Add this info to Readme
+* Issue labels
+    * Remove the 'good first issue' label and just keep the 'easy' label
+    * The 'fixed' label, does it have a use?
+    * 'invalid' label is not needed. I understand it's a default label as per https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels but it's best to just close issues. This would be helpful if there was a multistep/multidev process to handle issues.
+* Synfig dev docs
+   * The first section should be titled 'How to contribute'
+   * There should be a subsection to contribute code
+   * All of these except the end result are suggestions! it's worded as an obligation
+   * The current manual starts with 'read this carefully' in a condescending manner
+   * The current manual also asks people to learn Synfig before touching the code!
+   * It also has too much text! a joke or two is fine, but it's littered with extraneous stuff
+   * Shit is also told more than once, such as when telling ppl to open issues
+   * Don't tell people to read code structure, just leave it there for them to peruse
+   * Why does it end thanking you for the patience? did you make people hold doing nothing or gave them so much information they had to use conscious effort to read the whole thing?
+* Actual path
+    1. Introduce yourself in the forum. If you have issues at any time, please ask for help there
+    2. Build the code
+    3. Go check easy issues. You can tell you are working on something if you want pointers
+    4. Point to code style guide and test suite, before contributing back code
+    5. Commit message guidelines
+    5. Pull request guidelines
+
 * https://forums.synfig.org/t/this-is-why-synfig-has-few-new-devs/13685/11
 * https://forums.synfig.org/t/how-to-get-started-with-contributions/13694/2
 * https://forums.synfig.org/t/hello-im-new-here/13664
