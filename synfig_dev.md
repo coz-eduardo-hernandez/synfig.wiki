@@ -14,6 +14,17 @@ Among the roadmap, getting financing would also be great.
 Right now, I know there's one lead dev, but I think all the other devs are loosely. It would be nice to have 'leads' for subgroups, for example forum management, doc management, multi-platform support or whatever
 
 ## New dev path
+* https://wiki.synfig.org/Dev:Contribute_to_Code
+* https://forums.synfig.org/t/this-is-why-synfig-has-few-new-devs/13685/11
+* https://forums.synfig.org/t/how-to-get-started-with-contributions/13694/2
+* https://forums.synfig.org/t/hello-im-new-here/13664
+* https://forums.synfig.org/t/im-just-starting-out-why-do-none-of-my-png-image-files-show-up-in-the-synfig-file-system/13606
+* https://forums.synfig.org/t/frustrated-with-tutorials-not-working/13583
+* https://forums.synfig.org/t/improvements-for-the-forums/13462/14
+* https://forums.synfig.org/t/are-there-nightly-builds-artifacts-available-in-github/13526
+* https://forums.synfig.org/t/having-some-problem-in-building/13456/10
+* https://forums.synfig.org/t/how-and-where-to-start/13455/2
+* https://forums.synfig.org/t/synfig-newbie-mrbouzouki/13335/2
 
 ## Supporting organizations
 https://morevnaproject.org/ tries to support open animation
