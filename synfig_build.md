@@ -18,6 +18,7 @@
 * Well documented
 ### Others?
 * There are scripts for building Docker files, not sure how changes would impact those
+* It seems FreeBSD, DragonFlyBSD, NetBSD and OpenBSD are also supported?
 
 ## Limitations
 * I can't help with the Mac builds
