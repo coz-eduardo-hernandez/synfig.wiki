@@ -11,7 +11,9 @@ Among the roadmap, getting financing would also be great.
 * Would be good if Synfig didn't generate images when building if the images are present? Helps with incremental builds
 
 ## Devs
-Right now, I know there's one lead dev, but I think all the other devs are loosely. It would be nice to have 'leads' for subgroups, for example forum management, doc management, multi-platform support or whatever.
+Right now, I know there's one lead dev, but I think all the other devs are loosely. It would be nice to have 'leads' for subgroups, for example forum management, doc management, multi-platform support or whatever
+
+## New dev path
 
 ## Supporting organizations
 https://morevnaproject.org/ tries to support open animation
