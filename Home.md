@@ -7,6 +7,7 @@ Just a personal wiki for me to keep my thoughts about Synfig development
 * [[Synfig's dev process|synfig_dev]]
 * [[Synfig's new user path|synfig_new_user]]
 * [[Synfig's API|synfig_api]]
+* [[Synfig's finances|synfig_finance]]
 * [[Similar software|software_ref]]
 
 ## Components
