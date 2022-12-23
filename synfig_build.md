@@ -43,5 +43,7 @@
 * If you use CMake, learn the newer not terrible ways to use it
 * Autotools is better for low level software; it is more compatible with other systems, has fewer requirements, and allows tweaking very fine details better
 * People are requesting VS support, see https://forums.synfig.org/t/how-to-generate-visual-studio-2017-project-file-with-vcpkg/11591 . Supporting as many people as possible should be a goal rn for Synfig, so I guess the choice goes for CMake
+* Autotools tests for features, not versions
+* VS studio now has Makefile support
 
 
