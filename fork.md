@@ -10,4 +10,4 @@ Second thing: practical workflow. I'd want to maintain it like a long-term branc
 
 Third: document ALL changes from the Synfig Project! Yes, even those unrelated to code. That would make future merging of human capital easier.
 
-Either way, first step is actually remaking the autotools build system.
+Either way, first step is actually remaking the autotools build system. Second is updating GPLv3 or later notices. Third is changing the readme.md.
