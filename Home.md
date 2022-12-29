@@ -10,6 +10,7 @@ Just a personal wiki for me to keep my thoughts about Synfig development
 * [[Synfig's finances|synfig_finance]]
 * [[Similar software|software_ref]]
 * [[Insight from B4Artists|b4artists_insight]]
+* [[On forking...|fork]]
 
 ## Components
 * [[Synfig's documentation state|synfig_docs]]
