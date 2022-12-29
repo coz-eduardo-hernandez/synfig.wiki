@@ -9,3 +9,5 @@ Second thing: practical workflow. I'd want to maintain it like a long-term branc
 * Merge upstream on a branch, then squash-merge to the fork
 
 Third: document ALL changes from the Synfig Project! Yes, even those unrelated to code. That would make future merging of human capital easier.
+
+Either way, first step is actually remaking the autotools build system.
