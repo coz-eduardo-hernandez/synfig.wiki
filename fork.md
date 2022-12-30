@@ -10,4 +10,8 @@ Second thing: practical workflow. I'd want to maintain it like a long-term branc
 
 Third: document ALL changes from the Synfig Project! Yes, even those unrelated to code. That would make future merging of human capital easier.
 
+* For dev docs, maybe read the docs is not ideal; you usually host it in github (which implies git and waiting for pull requests to be reviewed) and has a more rigid structure than a wiki.
+* For docs, the idea is similar to code. There's a master branch?
+* The first thing should probably be reorganize the dev docs contents in code, docs, 
+
 Either way, first step is actually remaking the autotools build system. Second is updating GPLv3 or later notices. Third is changing the readme.md.
