@@ -10,8 +10,21 @@ Second thing: practical workflow. I'd want to maintain it like a long-term branc
 
 Third: document ALL changes from the Synfig Project! Yes, even those unrelated to code. That would make future merging of human capital easier.
 
-* For dev docs, maybe read the docs is not ideal; you usually host it in github (which implies git and waiting for pull requests to be reviewed) and has a more rigid structure than a wiki.
-* For docs, the idea is similar to code. There's a master branch?
+* For 'dev docs', maybe read the docs is not ideal; you usually host it in git (which implies learning git and waiting for pull requests to be reviewed) and has a more rigid structure than a wiki. Just the source + wiki (check Inkscape's at https://wiki.inkscape.org/wiki/Inkscape ) is enough as project documentation. For talk among devs, a forum/mailing list. Github also supports projects, which serve as roadmaps. For personal dev notes, fork and use the wiki. I don't plan to do real time communication though.
+* For user docs, the idea is similar to code. There's a manual that correspond to specific releases, and there's a master branch and this should be linked to the actual source code pull requests and the like. In this case, it's possible that Blender's / B4Artists manual are better models.
+* For user communication, such as showcases and talk among users? support? for those actual forums, like Discourse, are best.
+* The website, like a GitHub page, serves as the portal.
+
 * The first thing should probably be reorganize the dev docs contents in code, docs, 
+
+The README should include information such as:
+– What the project does
+– How to install and use it
+– Any dependencies or prerequisites
+– A list of contributors
+– Links to any related documentation
+
+Add a CONTRIBUTING file to help new contributors get started
+A CONTRIBUTING file is a great way to provide new contributors with an overview of the project, its goals and objectives, as well as any guidelines or standards that should be followed when contributing. It also helps set expectations for how contributions will be handled, such as who reviews them and what criteria must be met before they can be accepted.
 
 Either way, first step is actually remaking the autotools build system. Second is updating GPLv3 or later notices. Third is changing the readme.md.
