@@ -2,6 +2,7 @@
 * +: keep in the top level directory
 * A: create
 * <: move to dir
+* -: delete
 
 Current subdirectories in the top level directory:
 
@@ -28,7 +29,7 @@ Current files in the top level directory:
 
 * .gitignore (untracked file specification) +
 * .travis.yml (Travis CI continuous integration service configuration) < old
-* .valgrind (Valgrind's output) < old
+* .valgrind (Valgrind's output) -
 * 1-install-vcpkg.bat (First step to build using vcpkg) < old
 * 1-setup-linux-native.sh (First step to build in native Linux) < old
 * 1-setup-nix.sh (First step to build on non-Linux non-macOS non-MSYS2 POSIX-like systems) < old
@@ -44,7 +45,7 @@ Current files in the top level directory:
 * ChangeLog-generate.sh (Changelog generator) < old
 * ChangeLog-split.sh (Split changelog per source component i.e. ETL, synfig core, and synfig studio) < old
 * ChangeLog.last_id (Keeps track of the last ID in the changelog) < old
-* ChangeLog.md (User changelog) +
+* ChangeLog.md (User changelog) < old
 * LICENSE (Copy of the GPLv3) +
 * PACKAGING.md (Description of Synfig Studio intended to be included in packages) < old
 * README.md (Synfig project readme file) +
