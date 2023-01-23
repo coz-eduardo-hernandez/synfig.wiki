@@ -3,7 +3,7 @@
 * A: create
 * <: move to dir
 
-Current files in the top level directory:
+Current subdirectories in the top level directory:
 
 * .github/ (GitHub-related files) +
 * .tx/ (Transifex project files) +
@@ -23,6 +23,9 @@ Current files in the top level directory:
 * synfig-studio/ (Synfig GUI source) +
 * devtools/ (new directory for miscellaneous Synfig development tools) A
 * vcpkg-ports/ (vcpkg package manager for Visual Studio files) < old
+
+Current files in the top level directory:
+
 * .gitignore (untracked file specification) +
 * .travis.yml (Travis CI continuous integration service configuration) < old
 * .valgrind (Valgrind's output) < old
