@@ -7,7 +7,7 @@
 Current subdirectories in the top level directory:
 
 * .github/ (GitHub-related files) +
-* .tx/ (Transifex project files) +
+* .tx/ (Transifex project files) < old
 * .vscode/ (Visual Studio Code files) < old
 * ETL/ (Synfig's Extended Template Library source files) +
 * autobuild/ (autotools build files) < old
