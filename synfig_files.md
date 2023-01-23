@@ -24,33 +24,33 @@ Current files in the top level directory:
 * devtools/ (new directory for miscellaneous Synfig development tools) A
 * vcpkg-ports/ (vcpkg package manager for Visual Studio files) < old
 * .gitignore (untracked file specification) +
-* .travis.yml
-* .valgrind
-* 1-install-vcpkg.bat < old
-* 1-setup-linux-native.sh < old
-* 1-setup-nix.sh < old
-* 1-setup-osx-brew.sh < old
-* 1-setup-windows-msys2.sh < old
-* 2-build-cmake.sh < old
-* 2-build-debug.sh < old
-* 2-build-msys-cmake.sh < old
-* 2-build-production.sh < old
-* 3-package-osx-dmg.sh < old
-* CMakeLists.txt +
-* ChangeLog-development.md
-* ChangeLog-generate.sh < tools
-* ChangeLog-split.sh < tools
-* ChangeLog.last_id
-* ChangeLog.md
-* LICENSE +
-* PACKAGING.md
-* README.md +
-* appveyor.yml
-* build.conf.sample
-* travis.sh < tools
-* vcpkg.json
-* version-bump.sh < tools
-* version-release.sh < tools
+* .travis.yml (Travis CI continuous integration service configuration) < old
+* .valgrind (Valgrind's output) < old
+* 1-install-vcpkg.bat (First step to build using vcpkg) < old
+* 1-setup-linux-native.sh (First step to build in native Linux) < old
+* 1-setup-nix.sh (First step to build on non-Linux non-macOS non-MSYS2 POSIX-like systems) < old
+* 1-setup-osx-brew.sh (First step to build on macOS homebrew) < old
+* 1-setup-windows-msys2.sh (First step to build on MSYS2) < old
+* 2-build-cmake.sh (Second step with CMake) < old
+* 2-build-debug.sh (Second step for debug build with autotools) < old
+* 2-build-msys-cmake.sh (Second step for CMake under MSYS2) < old
+* 2-build-production.sh (Second step for production build with autotools) < old
+* 3-package-osx-dmg.sh (Third step to build the .dmg file for macOS) < old
+* CMakeLists.txt (CMake configuration file) < old
+* ChangeLog-development.md (Commit changelog, intended for devs) < old
+* ChangeLog-generate.sh (Changelog generator) < old
+* ChangeLog-split.sh (Split changelog per source component i.e. ETL, synfig core, and synfig studio) < old
+* ChangeLog.last_id (Keeps track of the last ID in the changelog) < old
+* ChangeLog.md (User changelog) +
+* LICENSE (Copy of the GPLv3) +
+* PACKAGING.md (Description of Synfig Studio intended to be included in packages) < old
+* README.md (Synfig project readme file) +
+* appveyor.yml (AppVeyor continuous integration service configuration) < old
+* build.conf.sample (Sample build.conf file that can be used when building with the autotools) < old
+* travis.sh (Script to assist with Travis CI integration) < old
+* vcpkg.json (vcpkg manifest file) < old
+* version-bump.sh (Helper script to update version numbers in the sources) < old
+* version-release.sh (Helper script to create a release from a testing branch) < old
 
 ## Process
 The idea is to do the changes above, then go through the 'old/' and review each file for usefulness. Outcomes can be things such as deletion, moving to another directory such as 'devtools/' or merging with other files, but there are no rules.
