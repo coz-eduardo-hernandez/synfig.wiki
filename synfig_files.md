@@ -1,24 +1,24 @@
 ## Legend
-* +: should definitely be top level
-* ?: needs deeper checking to know if it should be
-* =: should be removed later
-* -: should be removed now
+* +: stay in the top level directory
+* -: move to dir 'old', review then remove
 * A: create
 * <: move to dir
 
 Current files in the top level directory:
 
-* .github/ +
-* .tx/ + Transifex project https://developers.transifex.com/docs/using-the-client 
-* .vscode/ ? usually shouldn't be top-level, but there may be configurations that should be shared
-* ETL/ +
-* autobuild/ = If I plan to use only CMake, this folder is useless
-* bugs/ -
-* cmake/ +
-* packaging/
-* perf/scripts/
-* snap/
-* synfig-core/ +
+* .github/ (GitHub-related files) +
+* .tx/ (Transifex project files) + 
+* .vscode/ (Visual Studio Code files) < build
+* ETL/ (ETL source files) +
+* autobuild/ (autotools build files) < build
+* bugs/ (old bug management files) -
+* build/ (new build / dist / packaging directory) A
+* cmake/ (CMake-related files ) -
+* old/ (new directory for deprecated files) A
+* packaging/ (Nullsoft Scriptable Install System for Windows files) -
+* perf/ (Performance tests) -
+* snap/ (Canonical's Snapcraft app store files) -
+* synfig-core/ (Synfig CLI and lib source) +
 * synfig-docs/
 * synfig-osx/launcher/
 * synfig-studio/ +
@@ -52,3 +52,7 @@ Current files in the top level directory:
 * vcpkg.json
 * version-bump.sh < tools
 * version-release.sh < tools
+
+## References
+* [.github directory overview](https://stackoverflow.com/questions/60507097/is-there-an-overview-of-what-can-go-into-a-github-dot-github-directory/61301254#61301254)
+* [Transifex's "Using the client" docs](https://developers.transifex.com/docs/using-the-client)
