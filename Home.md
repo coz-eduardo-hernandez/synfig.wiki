@@ -20,7 +20,7 @@ Just a personal wiki for me to keep my thoughts about Synfig development
 
 ## Software
 ### About
-* [[Synfig's source files organization|synfig_files]]
+* [[Synfig's top-level file organization|synfig_top_files]]
 * [[Synfig's build process notes|synfig_build]]
 ### Improvements
 * [[Synfig's SVG support|synfig_svg]]
