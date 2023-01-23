@@ -7,9 +7,9 @@ Current files in the top level directory:
 
 * .github/ (GitHub-related files) +
 * .tx/ (Transifex project files) +
-* .vscode/ (Visual Studio Code files) < build
+* .vscode/ (Visual Studio Code files) < old
 * ETL/ (Synfig's Extended Template Library source files) +
-* autobuild/ (autotools build files) < build
+* autobuild/ (autotools build files) < old
 * bugs/ (old bug management files) < old
 * build/ (new build / dist / packaging directory) A
 * cmake/ (CMake-related files ) < old
