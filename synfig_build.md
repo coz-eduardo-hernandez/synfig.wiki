@@ -1,6 +1,6 @@
 ## Goals
 ### Simplify
-* Build all with a single command
+* Build all with a single command line
 * Single pipeline
 * Non-recursive
 * Automated full packaging
