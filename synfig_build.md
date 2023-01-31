@@ -26,7 +26,7 @@
 ## About the current autotools process
 * the autotools debug file copies the build.conf file (if the user created one) to the build dir, so far it only supports multithreads for make?
 * using namespace std is the cause of breakable when building with the autotools... therefore a coding style guide is needed
-Synfig uses scripts to 'prepare the environment'. I don't like how it's recommended to run those scripts without looking at what's going on; additionally it seems excessive for devs to support unlimited different configurations when it would be painless for users to adjust the building/install process. The only reason to do this is automatic deployment... and for those a simple script that just copies the behavior explained in the docs can be provided. Maybe Docker? Docker uses a Dockerfile to build a Docker Image, which is placed in a Docker container.
+* Synfig uses scripts to 'prepare the environment'. I don't like how it's recommended to run those scripts without looking at what's going on; additionally it seems excessive for devs to support unlimited different configurations when it would be painless for users to adjust the building/install process. The only reason to do this is automatic deployment... and for those a simple script that just copies the behavior explained in the docs can be provided. Maybe Docker? Docker uses a Dockerfile to build a Docker Image, which is placed in a Docker container.
 
 In the docs
 * 1-setup-linux-native.sh
